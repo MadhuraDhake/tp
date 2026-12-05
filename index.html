@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Happy Birthday, My Love ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+<section class="hero">
+  <div class="mini">♡ ───────── ♡ ───────── ♡</div>
+  <h1>Happy Birthday, My Love</h1>
+  <p class="script">Here's a small gift for you</p>
+  <div class="wish card">
+    <h2>Nowwwwwwww</h2><p>please!</p>
+    <button class="primary" id="wishBtn">🎂 Make a Wish! 🎂</button>
+  </div>
+</section>
+
+<section class="card gallery">
+  <h2 class="moments-title">Some of our captured moments!</h2>
+  <div class="photo-box">
+    <img id="mainPhoto" src="assets/photo1.jpg" alt="Our memory">
+    <button class="arr left" id="prev">‹</button><button class="arr right" id="next">›</button>
+  </div>
+  <div class="caption script" id="caption">Me being your personal backapack 😚</div>
+  <div class="dots" id="dots"></div>
+  <div class="thumbs" id="thumbs"></div>
+  <div class="small">SWIPE, OR USE THE ARROWS</div>
+</section>
+
+<section class="card reasons">
+  <span class="pill">💌 &nbsp;A LITTLE GAME</span>
+  <h2>I love you becauseeee</h2>
+  <p class="subtitle">Spin the wheel and let it choose one of the reasons. You can spin it as many times as you want. ♡</p>
+  <div class="wheel-area">
+    <div class="pointer">▼</div>
+    <div class="wheel" id="wheel">
+      <div class="wheel-label l1">YOU<br>SEE ME</div>
+      <div class="wheel-label l2">YOU<br>UNDERSTAND ME</div>
+      <div class="wheel-label l3">YOUR<br>BEAUTIFUL HEART</div>
+      <div class="wheel-label l4">YOU<br>JUST KNOW</div>
+      <div class="wheel-label l5">YOU MAKE<br>EVERYTHING FUN</div>
+      <div class="wheel-label l6">WHEN<br>IT'S YOU</div>
+      <div class="wheel-center">♡</div>
+    </div>
+  </div>
+  <button class="primary spin-btn" id="spinBtn">💗 Spin for a reason</button>
+  <p class="spin-note">Spin me againnn if you want another one 🤭</p>
+  <div class="reason-popup" id="reasonPopup">
+    <button class="close-popup" id="closeReason">×</button>
+    <div class="popup-heart">♥</div>
+    <h3 id="popupTitle"></h3>
+    <p id="popupText"></p>
+  </div>
+</section>
+
+<section class="card letter-section">
+  <div class="envelope-wrap">
+    <div class="envelope" id="envelope"><div class="flap"></div><div class="heart">♥</div><div class="stamp">♥</div></div>
+  </div>
+  <button class="primary" id="letterBtn">💌 Open with love!</button>
+  <div class="letter" id="letter">
+    <h2>To my Aaditya,</h2>
+    <p>I don’t know where to start, but since you told me so late that it’s your birthday aaj—and considering how forgetful I am—I’m really sorry I wasn’t able to get you anything else but this. I hope you like it. 🤍</p>
+    <p>This is something that was already in my mind for your known-to-me birthday, but since you decided to surprise me with this new information, I’m preponing the idea, okayyy!! Ata chalvun ghe. 😂</p>
+    <p>You are very special to me, Aadityaa. I know aplyala khup kami time zala ahe ek-mekanna olkhun, but somehow, it still feels enough to me. Asa vatta ki jitka vel aapan sobat ghalavlay, tevdhach bas ahe mala tula olkhayla.</p>
+    <p>Tu majhya sathi khup mahatvacha ahes, Aaditya. Mala te tula dakhavta nahi yet, pn kharach ahes. You are someone I didn’t know I needed until I got you. And no matter what, I trust you. 🤍</p>
+    <p>Ups and downs yet rahnaar ahet, and we’re gonna sort them out like the good kids we are, okayyy!!?</p>
+    <p>Trust me when I say this you are enough, Aadityaa. Nothing else matters. Tu ahes, baki kahi matter nahi karat, majhi princess.</p>
+    <p>I love you, Aaditya. ❤️</p>
+    <p>Once again, wishing you a very happy birthday, my love. 🤍</p>
+    <p class="script sign">Yours,<br>Madhura</p>
+  </div>
+</section>
+
+<section class="card songs">
+  <span class="pill">🎵 &nbsp;SONGS</span>
+  <h2>Songs Reminding Me of You</h2>
+  <p class="subtitle">A tiny soundtrack for us</p>
+  <div class="song-list" id="songList"></div>
+</section>
+
+<footer>Made with ♥ for my favourite person</footer>
+</div>
+<div class="toast" id="toast">Make a wish! ✨</div>
+<script src="script.js"></script>
+</body>
+</html>
